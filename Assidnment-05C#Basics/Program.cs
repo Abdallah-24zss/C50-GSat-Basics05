@@ -3,6 +3,7 @@
     class Book
     {
         private string password = "secret";
+        internal int copiesInStock = 5;
     }
     internal class Program
     {
@@ -14,11 +15,24 @@
             // Try to print it from Main (outside the class).
             // What happens, and why?
 
-            Book book = new Book();
+            //Book book = new Book();
 
             // Console.WriteLine(book.password);
             // Compilation Error because password is private
             // and cannot be accessed outside the Book class.
+
+            #endregion
+
+            #region Q2
+
+            // Add an internal int copiesInStock = 5; field to Book.
+            // Print it from Main. Does it compile? Why?
+
+            Book book = new Book();
+            Console.WriteLine(book.copiesInStock);
+
+            // Yes, it compiles because internal members
+            // can be accessed within the same assembly.
 
             #endregion
         }
