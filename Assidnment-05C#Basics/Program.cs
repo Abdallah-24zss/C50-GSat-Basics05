@@ -1,10 +1,18 @@
 ﻿namespace Assidnment_05C_Basics
 {
+    enum Genre
+    {
+        Fiction,
+        NonFiction,
+        Science
+    }
     class Book
     {
         private string password = "secret";
         internal int copiesInStock = 5;
         public string Title;
+
+        public Genre Genre {  get; set; }
     }
     internal class Program
     {
@@ -42,9 +50,21 @@
             // Add a public string Title; field to Book.
             // Set it and print it from Main.
 
+            //Book book = new Book();
+            //book.Title = "C# Basics";
+            //Console.WriteLine(book.Title);
+
+            #endregion
+
+            #region Q4
+
+            // Declare an enum Genre { Fiction, NonFiction, Science }.
+            // Add a Genre property to Book,
+            // assign it Genre.Science, and print it.
+
             Book book = new Book();
-            book.Title = "C# Basics";
-            Console.WriteLine(book.Title);
+            book.Genre = Genre.Science;
+            Console.WriteLine(book.Genre);
 
             #endregion
         }
